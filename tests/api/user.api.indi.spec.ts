@@ -3,7 +3,7 @@ import { expect, test } from "../../src/fixture/apiFixture";
 
 import type { ApiHelper } from '../../src/api/ApiHelper';
 
-let Token = process.env.TOKEN!;
+let Token = process.env.API_TOKEN!;
 let Auth_Header = {Authorization : `Bearer ${Token}`}
 
 
