@@ -4,8 +4,8 @@ import { ALL } from "dns";
 
 let OAUTH_CONFIG = {
 
-    client_id: process.env.CLIENT_ID,
-    client_secret: process.env.CLIENT_SECRET,
+    client_id: process.env.OAUTH_CLIENT_ID,
+    client_secret: process.env.OAUTH_CLIENT_SECRET,
     grant_type: process.env.GRANT_TYPE
 
 }

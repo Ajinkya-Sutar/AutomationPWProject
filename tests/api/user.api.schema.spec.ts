@@ -4,7 +4,7 @@ import {test ,expect} from '../../src/fixture/apiFixture';
 
 import Ajv from 'ajv'; //Another Json schema validator libray
 
-let Token = process.env.TOKEN;
+let Token = process.env.API_TOKEN;
 
 let Auth_Header = {
     Authorization: `Bearer ${Token}`
