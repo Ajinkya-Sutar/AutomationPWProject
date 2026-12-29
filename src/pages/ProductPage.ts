@@ -33,6 +33,7 @@ export class ProductPage  extends BasePage{
 
 
     async getHeader(): Promise<string> {
+         await this.productHeader.waitFor({ state: 'visible' });
 
         return await this.productHeader.innerText();
 
