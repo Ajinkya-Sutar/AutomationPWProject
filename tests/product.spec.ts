@@ -14,7 +14,9 @@ test('verify log is visible ' , async ({ productPage})=>{
 
 })
 
-test('verify product header ' , async ({productPage})=>{
+test('verify product header ' , async ({productPage,homePage,searchResultPage})=>{
+   await homePage.doSearch('macbook');
+    await searchResultPage.selectProduct('MacBook Pro');
    let header : string = await productPage.getHeader();
 
    expect(header).toBe('MacBook Pro');
