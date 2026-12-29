@@ -25,7 +25,7 @@ export default defineConfig({
   /* Retry on CI only */
   retries: 0,
   /* Opt out of parallel tests on CI. */
-  workers: 4,
+  workers: process.env.CI ? 4 :4  ,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
  reporter: [
     ["list"],
@@ -38,7 +38,7 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
      baseURL: process.env.BASE_URL,
-     headless : false,
+     headless : !process.env.CI ?  false : true,
      screenshot : "on-first-failure",
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */

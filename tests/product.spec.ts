@@ -28,7 +28,7 @@ test('verify Image count ' , async({homePage,searchResultPage , productPage}) =>
 })
 
 
-test.only('verify product Info' , async({homePage,searchResultPage , productPage}) =>{
+test('verify product Info' , async({homePage,searchResultPage , productPage}) =>{
     await homePage.doSearch('macbook');
     await searchResultPage.selectProduct('MacBook Pro');
     let actualProductMap = await productPage.productInfo();

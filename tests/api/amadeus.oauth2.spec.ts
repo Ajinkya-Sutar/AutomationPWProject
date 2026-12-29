@@ -60,11 +60,4 @@ test('verify get location data ', async ({ request }) => {
     const allRanks = responseBody.data.map((item: any) => item.rank);
 
     console.log('All ranks:', allRanks);
-    
-
-
-   
-
-
-
 })
