@@ -1,0 +1,8 @@
+{
+  id: 8746087,
+  name: 'Pooja Bhattachahry',
+  email: 'pooja_bhat_43@bose.example',
+  gender: 'female',
+  status: 'active'
+}
+200 https://gorest.co.in/public/v2/users/8746087 OK

@@ -1,0 +1,89 @@
+responseBody  {
+  data: [
+    {
+      tags: [Array],
+      address: [Object],
+      rank: '9',
+      geoCode: [Object],
+      detailedName: 'New York/US: John F. Kennedy',
+      relevance: 25.85,
+      analytics: [Object],
+      name: 'Tokyo HND',
+      id: 'N6P9SfQ0',
+      subType: 'AIRPORT',
+      distance: [Object],
+      type: 'location',
+      iataCode: '[object Object]',
+      category: 'BEACH_PARK',
+      self: [Object],
+      timeZoneOffset: '-05:00'
+    },
+    {
+      iataCode: '[object Object]',
+      relevance: 45.19,
+      subType: 'AIRPORT',
+      timeZoneOffset: '-05:00',
+      address: [Object],
+      tags: [Array],
+      id: '5MHcgPRp',
+      distance: [Object],
+      type: 'city',
+      category: 'SIGHTS',
+      detailedName: 'New York/US: John F. Kennedy',
+      rank: '9',
+      self: [Object],
+      geoCode: [Object],
+      name: 'Paris CDG',
+      analytics: [Object]
+    },
+    {
+      distance: [Object],
+      address: [Object],
+      geoCode: [Object],
+      rank: '2',
+      subType: 'AIRPORT',
+      category: 'SHOPPING',
+      timeZoneOffset: '+01:00',
+      name: 'New York JFK',
+      self: [Object],
+      analytics: [Object],
+      detailedName: 'London/GB: Heathrow',
+      relevance: 18.1,
+      iataCode: '[object Object]',
+      type: 'airport',
+      tags: [Array],
+      id: 'qcuKfqXE'
+    },
+    {
+      analytics: [Object],
+      tags: [Array],
+      id: '2ttLrYis',
+      iataCode: '[object Object]',
+      detailedName: 'Tokyo/JP: Narita',
+      subType: 'DISTRICT',
+      address: [Object],
+      geoCode: [Object],
+      name: 'Tokyo HND',
+      relevance: 88.83,
+      self: [Object],
+      timeZoneOffset: '+09:00',
+      category: 'SIGHTS',
+      distance: [Object],
+      type: 'city',
+      rank: '3'
+    }
+  ],
+  meta: {
+    count: 499,
+    links: {
+      first: 'https://gracious-alliance.name/',
+      last: 'https://wobbly-blight.info',
+      next: 'https://reflecting-vestment.com',
+      previous: 'https://scientific-lawmaker.net',
+      self: 'https://gummy-shoulder.name',
+      up: 'https://raw-exasperation.biz/'
+    }
+  }
+}
+9
+All ranks: [ '9', '9', '2', '3' ]

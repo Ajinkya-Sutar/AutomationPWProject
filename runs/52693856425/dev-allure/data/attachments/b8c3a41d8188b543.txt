@@ -1,0 +1,53 @@
+responseBody  {
+  data: [
+    {
+      name: 'London LHR',
+      timeZoneOffset: '-05:00',
+      tags: [Array],
+      analytics: [Object],
+      rank: '6',
+      subType: 'AIRPORT',
+      type: 'airport',
+      geoCode: [Object],
+      self: [Object],
+      id: 'Bnemkb9F',
+      detailedName: 'London/GB: Heathrow',
+      address: [Object],
+      iataCode: '[object Object]',
+      category: 'HISTORICAL',
+      distance: [Object],
+      relevance: 96.78
+    },
+    {
+      type: 'location',
+      iataCode: '[object Object]',
+      detailedName: 'London/GB: Heathrow',
+      name: 'Paris CDG',
+      relevance: 54.29,
+      distance: [Object],
+      address: [Object],
+      tags: [Array],
+      analytics: [Object],
+      rank: '2',
+      id: 'uqvFKqzG',
+      self: [Object],
+      category: 'NIGHTLIFE',
+      geoCode: [Object],
+      timeZoneOffset: '+09:00',
+      subType: 'CITY'
+    }
+  ],
+  meta: {
+    count: 478,
+    links: {
+      first: 'https://wealthy-reward.net',
+      last: 'https://unwritten-lace.biz',
+      next: 'https://hospitable-certification.biz/',
+      previous: 'https://ragged-euphonium.com/',
+      self: 'https://mediocre-soliloquy.net/',
+      up: 'https://wry-legend.info'
+    }
+  }
+}
+6
+All ranks: [ '6', '2' ]
