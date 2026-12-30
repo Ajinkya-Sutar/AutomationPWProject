@@ -1,0 +1,75 @@
+[
+  {
+    id: 8748981,
+    name: 'monster verse',
+    email: 'Apiautomation_Arch.Lubowitz1798610582134@gmail.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8748980,
+    name: 'Brett_Borer23',
+    email: 'Apiautomation_Arch.Lubowitz1798610582060@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748966,
+    name: 'monster verse',
+    email: 'Apiautomation_Arch.Lubowitz1798610391648@gmail.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8748965,
+    name: 'Brett_Borer23',
+    email: 'Apiautomation_Arch.Lubowitz1798610391418@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748959,
+    name: 'Brett_Borer23',
+    email: 'Apiautomation_Arch.Lubowitz1798609857954@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748958,
+    name: 'monster verse',
+    email: 'Apiautomation_Arch.Lubowitz1798609857986@gmail.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8748954,
+    name: 'monster verse',
+    email: 'Apiautomation_Arch.Lubowitz1798609698639@gmail.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8748952,
+    name: 'Brett_Borer23',
+    email: 'Apiautomation_Arch.Lubowitz1798609698378@gmail.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748920,
+    name: 'monster verse',
+    email: 'Apiautomation_Arch.Lubowitz1798608979015@gmail.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8748921,
+    name: 'Brett_Borer23',
+    email: 'Apiautomation_Arch.Lubowitz1798608979010@gmail.com',
+    gender: 'male',
+    status: 'active'
+  }
+]
+200 https://gorest.co.in/public/v2/users
+application/json; charset=utf-8
+[{"id":8748981,"name":"monster verse","email":"Apiautomation_Arch.Lubowitz1798610582134@gmail.com","gender":"male","status":"inactive"},{"id":8748980,"name":"Brett_Borer23","email":"Apiautomation_Arch.Lubowitz1798610582060@gmail.com","gender":"male","status":"active"},{"id":8748966,"name":"monster verse","email":"Apiautomation_Arch.Lubowitz1798610391648@gmail.com","gender":"male","status":"inactive"},{"id":8748965,"name":"Brett_Borer23","email":"Apiautomation_Arch.Lubowitz1798610391418@gmail.com

@@ -1,0 +1,107 @@
+responseBody  {
+  data: [
+    {
+      iataCode: '[object Object]',
+      address: [Object],
+      type: 'airport',
+      timeZoneOffset: 'UTC',
+      tags: [Array],
+      relevance: 90.92,
+      rank: '1',
+      distance: [Object],
+      self: [Object],
+      detailedName: 'New York/US: John F. Kennedy',
+      category: 'RESTAURANT',
+      subType: 'POINT_OF_INTEREST',
+      id: 'ZclzpRkZ',
+      geoCode: [Object],
+      analytics: [Object],
+      name: 'Tokyo HND'
+    },
+    {
+      subType: 'DISTRICT',
+      id: 'E9PPx1fo',
+      analytics: [Object],
+      timeZoneOffset: '+09:00',
+      type: 'city',
+      iataCode: '[object Object]',
+      tags: [Array],
+      name: 'London LHR',
+      rank: '7',
+      geoCode: [Object],
+      distance: [Object],
+      self: [Object],
+      category: 'SIGHTS',
+      detailedName: 'Paris/FR: Charles de Gaulle',
+      relevance: 16.24,
+      address: [Object]
+    },
+    {
+      address: [Object],
+      id: 'SIBEQjB1',
+      subType: 'DISTRICT',
+      rank: '9',
+      type: 'city',
+      category: 'SIGHTS',
+      timeZoneOffset: '+09:00',
+      name: 'London LHR',
+      self: [Object],
+      tags: [Array],
+      geoCode: [Object],
+      detailedName: 'Paris/FR: Charles de Gaulle',
+      relevance: 11.82,
+      iataCode: '[object Object]',
+      distance: [Object],
+      analytics: [Object]
+    },
+    {
+      name: 'Paris CDG',
+      address: [Object],
+      iataCode: '[object Object]',
+      tags: [Array],
+      geoCode: [Object],
+      type: 'city',
+      self: [Object],
+      timeZoneOffset: '+09:00',
+      detailedName: 'London/GB: Heathrow',
+      relevance: 91.14,
+      id: 'i9bQTDuJ',
+      distance: [Object],
+      analytics: [Object],
+      category: 'SIGHTS',
+      rank: '3',
+      subType: 'CITY'
+    },
+    {
+      analytics: [Object],
+      distance: [Object],
+      tags: [Array],
+      self: [Object],
+      geoCode: [Object],
+      subType: 'CITY',
+      address: [Object],
+      detailedName: 'Tokyo/JP: Narita',
+      type: 'airport',
+      id: '4AhbaZhF',
+      relevance: 1.56,
+      iataCode: '[object Object]',
+      rank: '4',
+      timeZoneOffset: '-05:00',
+      name: 'Tokyo HND',
+      category: 'SIGHTS'
+    }
+  ],
+  meta: {
+    count: 80,
+    links: {
+      first: 'https://handy-devil.net/',
+      last: 'https://candid-toaster.biz/',
+      next: 'https://super-toothbrush.net/',
+      previous: 'https://deafening-minority.biz/',
+      self: 'https://vain-fax.net',
+      up: 'https://unconscious-fuel.info/'
+    }
+  }
+}
+1
+All ranks: [ '1', '7', '9', '3', '4' ]

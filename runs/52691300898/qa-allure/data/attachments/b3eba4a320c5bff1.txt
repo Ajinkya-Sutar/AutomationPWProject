@@ -1,0 +1,89 @@
+responseBody  {
+  data: [
+    {
+      analytics: [Object],
+      address: [Object],
+      iataCode: '[object Object]',
+      relevance: 65.22,
+      type: 'city',
+      id: 'pHIgNls9',
+      rank: '3',
+      geoCode: [Object],
+      timeZoneOffset: '-05:00',
+      self: [Object],
+      category: 'SHOPPING',
+      subType: 'POINT_OF_INTEREST',
+      tags: [Array],
+      name: 'New York JFK',
+      distance: [Object],
+      detailedName: 'New York/US: John F. Kennedy'
+    },
+    {
+      timeZoneOffset: '+01:00',
+      name: 'Tokyo HND',
+      type: 'location',
+      id: '5hwD6p3i',
+      rank: '7',
+      detailedName: 'New York/US: John F. Kennedy',
+      category: 'SIGHTS',
+      self: [Object],
+      analytics: [Object],
+      subType: 'POINT_OF_INTEREST',
+      distance: [Object],
+      iataCode: '[object Object]',
+      address: [Object],
+      tags: [Array],
+      geoCode: [Object],
+      relevance: 22.96
+    },
+    {
+      detailedName: 'New York/US: John F. Kennedy',
+      address: [Object],
+      relevance: 28.94,
+      category: 'RESTAURANT',
+      rank: '6',
+      name: 'Tokyo HND',
+      iataCode: '[object Object]',
+      distance: [Object],
+      id: 'tK3Zqbqz',
+      subType: 'AIRPORT',
+      analytics: [Object],
+      tags: [Array],
+      type: 'city',
+      geoCode: [Object],
+      timeZoneOffset: '+01:00',
+      self: [Object]
+    },
+    {
+      detailedName: 'London/GB: Heathrow',
+      rank: '6',
+      subType: 'AIRPORT',
+      iataCode: '[object Object]',
+      timeZoneOffset: '+01:00',
+      relevance: 6.56,
+      geoCode: [Object],
+      analytics: [Object],
+      self: [Object],
+      address: [Object],
+      category: 'NIGHTLIFE',
+      tags: [Array],
+      name: 'Dubai DXB',
+      distance: [Object],
+      id: 'U5OT67Eg',
+      type: 'city'
+    }
+  ],
+  meta: {
+    count: 36,
+    links: {
+      first: 'https://amused-plain.name',
+      last: 'https://lovely-kettledrum.com',
+      next: 'https://naughty-switchboard.info/',
+      previous: 'https://carefree-earth.net/',
+      self: 'https://fantastic-viability.info',
+      up: 'https://monumental-accelerator.com'
+    }
+  }
+}
+3
+All ranks: [ '3', '7', '6', '6' ]
