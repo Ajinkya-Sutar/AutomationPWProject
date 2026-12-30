@@ -1,0 +1,107 @@
+responseBody  {
+  data: [
+    {
+      subType: 'AIRPORT',
+      type: 'airport',
+      self: [Object],
+      geoCode: [Object],
+      relevance: 22.74,
+      analytics: [Object],
+      tags: [Array],
+      id: 'EVOf3HOV',
+      address: [Object],
+      rank: '9',
+      detailedName: 'New York/US: John F. Kennedy',
+      name: 'London LHR',
+      distance: [Object],
+      category: 'BEACH_PARK',
+      iataCode: '[object Object]',
+      timeZoneOffset: '-05:00'
+    },
+    {
+      analytics: [Object],
+      tags: [Array],
+      distance: [Object],
+      id: '02B1zhj9',
+      relevance: 99.91,
+      subType: 'AIRPORT',
+      geoCode: [Object],
+      iataCode: '[object Object]',
+      category: 'NIGHTLIFE',
+      type: 'location',
+      self: [Object],
+      name: 'Dubai DXB',
+      rank: '1',
+      detailedName: 'London/GB: Heathrow',
+      address: [Object],
+      timeZoneOffset: 'UTC'
+    },
+    {
+      subType: 'CITY',
+      relevance: 70.98,
+      geoCode: [Object],
+      rank: '2',
+      category: 'BEACH_PARK',
+      timeZoneOffset: '+01:00',
+      tags: [Array],
+      analytics: [Object],
+      address: [Object],
+      type: 'city',
+      name: 'New York JFK',
+      iataCode: '[object Object]',
+      detailedName: 'London/GB: Heathrow',
+      self: [Object],
+      id: 'ZqGriire',
+      distance: [Object]
+    },
+    {
+      rank: '7',
+      geoCode: [Object],
+      distance: [Object],
+      id: 'h5XTwIqS',
+      type: 'city',
+      timeZoneOffset: '+09:00',
+      self: [Object],
+      address: [Object],
+      iataCode: '[object Object]',
+      category: 'RESTAURANT',
+      relevance: 29.31,
+      tags: [Array],
+      detailedName: 'Tokyo/JP: Narita',
+      subType: 'CITY',
+      analytics: [Object],
+      name: 'Dubai DXB'
+    },
+    {
+      analytics: [Object],
+      category: 'RESTAURANT',
+      distance: [Object],
+      id: 'vofOyJlt',
+      type: 'airport',
+      detailedName: 'Paris/FR: Charles de Gaulle',
+      rank: '7',
+      iataCode: '[object Object]',
+      tags: [Array],
+      subType: 'AIRPORT',
+      timeZoneOffset: '+01:00',
+      self: [Object],
+      geoCode: [Object],
+      name: 'Dubai DXB',
+      relevance: 13.82,
+      address: [Object]
+    }
+  ],
+  meta: {
+    count: 60,
+    links: {
+      first: 'https://alert-suv.org/',
+      last: 'https://precious-requirement.com/',
+      next: 'https://spherical-premium.org/',
+      previous: 'https://critical-creature.info/',
+      self: 'https://french-filter.net',
+      up: 'https://forceful-heartbeat.info/'
+    }
+  }
+}
+9
+All ranks: [ '9', '1', '2', '7', '7' ]

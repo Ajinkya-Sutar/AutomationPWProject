@@ -1,0 +1,35 @@
+responseBody  {
+  data: [
+    {
+      iataCode: '[object Object]',
+      name: 'Tokyo HND',
+      self: [Object],
+      relevance: 75.97,
+      rank: '1',
+      distance: [Object],
+      geoCode: [Object],
+      address: [Object],
+      id: 'sj1g662U',
+      analytics: [Object],
+      type: 'location',
+      timeZoneOffset: '+09:00',
+      detailedName: 'London/GB: Heathrow',
+      subType: 'AIRPORT',
+      category: 'HISTORICAL',
+      tags: [Array]
+    }
+  ],
+  meta: {
+    count: 101,
+    links: {
+      first: 'https://infamous-hello.name/',
+      last: 'https://timely-moment.name',
+      next: 'https://rare-valley.name',
+      previous: 'https://separate-fireplace.info',
+      self: 'https://splendid-configuration.com',
+      up: 'https://each-depot.org/'
+    }
+  }
+}
+1
+All ranks: [ '1' ]

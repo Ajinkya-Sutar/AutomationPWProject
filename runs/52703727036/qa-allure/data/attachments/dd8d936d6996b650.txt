@@ -1,0 +1,12 @@
+pwtestbatch@open.com : pw123
+ meta data price  [ '$2,000.00', 'Ex Tax: $2,000.00' ]
+Apple Product Map(8) {
+  'productImageCount' => 3,
+  'productHeader' => 'MacBook Pro',
+  'Brand' => 'Apple',
+  'Product Code' => 'Product 18',
+  'Reward Points' => '800',
+  'Availability' => 'Out Of Stock',
+  'Product price' => '$2,000.00',
+  'Ex Tax' => '$2,000.00'
+}
