@@ -87,7 +87,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: Ajinkya-Sutar/PWProjectOpenCart
+          repository: Ajinkya-Sutar/AutomationPWProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -191,7 +191,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: Ajinkya-Sutar/PWProjectOpenCart
+          repository: Ajinkya-Sutar/AutomationPWProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -295,7 +295,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: Ajinkya-Sutar/PWProjectOpenCart
+          repository: Ajinkya-Sutar/AutomationPWProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -400,7 +400,7 @@ jobs:
       - name: Checkout QA repo
         uses: actions/checkout@v4
         with:
-          repository: Ajinkya-Sutar/PWProjectOpenCart
+          repository: Ajinkya-Sutar/AutomationPWProject
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
