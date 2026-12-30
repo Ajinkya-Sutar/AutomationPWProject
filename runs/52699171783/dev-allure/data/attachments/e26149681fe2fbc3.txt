@@ -1,0 +1,35 @@
+responseBody  {
+  data: [
+    {
+      iataCode: '[object Object]',
+      type: 'airport',
+      analytics: [Object],
+      relevance: 54.72,
+      rank: '1',
+      self: [Object],
+      tags: [Array],
+      address: [Object],
+      distance: [Object],
+      category: 'HISTORICAL',
+      geoCode: [Object],
+      name: 'Tokyo HND',
+      timeZoneOffset: 'UTC',
+      id: 'KhE51Z5Q',
+      subType: 'AIRPORT',
+      detailedName: 'Tokyo/JP: Narita'
+    }
+  ],
+  meta: {
+    count: 390,
+    links: {
+      first: 'https://primary-minor.name',
+      last: 'https://amazing-testing.name',
+      next: 'https://advanced-siege.info/',
+      previous: 'https://complete-section.biz',
+      self: 'https://amused-markup.com',
+      up: 'https://brilliant-newsstand.com/'
+    }
+  }
+}
+1
+All ranks: [ '1' ]
