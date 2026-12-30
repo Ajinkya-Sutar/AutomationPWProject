@@ -1,0 +1,53 @@
+responseBody  {
+  data: [
+    {
+      rank: '1',
+      category: 'HISTORICAL',
+      type: 'airport',
+      subType: 'CITY',
+      address: [Object],
+      self: [Object],
+      tags: [Array],
+      timeZoneOffset: 'UTC',
+      id: '3y3XohXw',
+      distance: [Object],
+      analytics: [Object],
+      geoCode: [Object],
+      name: 'Dubai DXB',
+      iataCode: '[object Object]',
+      detailedName: 'New York/US: John F. Kennedy',
+      relevance: 40.46
+    },
+    {
+      subType: 'POINT_OF_INTEREST',
+      geoCode: [Object],
+      tags: [Array],
+      iataCode: '[object Object]',
+      distance: [Object],
+      rank: '4',
+      address: [Object],
+      type: 'city',
+      name: 'Tokyo HND',
+      timeZoneOffset: 'UTC',
+      relevance: 16.89,
+      self: [Object],
+      analytics: [Object],
+      detailedName: 'Tokyo/JP: Narita',
+      id: 'NWZRD1og',
+      category: 'NIGHTLIFE'
+    }
+  ],
+  meta: {
+    count: 47,
+    links: {
+      first: 'https://jam-packed-scale.org',
+      last: 'https://triangular-ceramic.org',
+      next: 'https://scientific-wedding.com/',
+      previous: 'https://unrealistic-import.info/',
+      self: 'https://clear-providence.name',
+      up: 'https://putrid-deck.org'
+    }
+  }
+}
+1
+All ranks: [ '1', '4' ]

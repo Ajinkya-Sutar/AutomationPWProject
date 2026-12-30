@@ -1,0 +1,71 @@
+responseBody  {
+  data: [
+    {
+      self: [Object],
+      analytics: [Object],
+      detailedName: 'London/GB: Heathrow',
+      rank: '8',
+      id: 'f8Wit8jd',
+      tags: [Array],
+      geoCode: [Object],
+      distance: [Object],
+      iataCode: '[object Object]',
+      timeZoneOffset: 'UTC',
+      relevance: 14.05,
+      address: [Object],
+      name: 'Paris CDG',
+      subType: 'AIRPORT',
+      category: 'HISTORICAL',
+      type: 'airport'
+    },
+    {
+      relevance: 64.2,
+      detailedName: 'London/GB: Heathrow',
+      address: [Object],
+      analytics: [Object],
+      self: [Object],
+      timeZoneOffset: '+01:00',
+      category: 'SIGHTS',
+      iataCode: '[object Object]',
+      id: 'qHBMEC8o',
+      distance: [Object],
+      geoCode: [Object],
+      name: 'Tokyo HND',
+      rank: '6',
+      tags: [Array],
+      subType: 'POINT_OF_INTEREST',
+      type: 'city'
+    },
+    {
+      relevance: 57.27,
+      geoCode: [Object],
+      category: 'SHOPPING',
+      id: 'wKEyVKLr',
+      iataCode: '[object Object]',
+      name: 'Paris CDG',
+      timeZoneOffset: '+01:00',
+      detailedName: 'Paris/FR: Charles de Gaulle',
+      rank: '3',
+      analytics: [Object],
+      subType: 'DISTRICT',
+      self: [Object],
+      type: 'airport',
+      tags: [Array],
+      distance: [Object],
+      address: [Object]
+    }
+  ],
+  meta: {
+    count: 381,
+    links: {
+      first: 'https://compassionate-premium.info/',
+      last: 'https://clear-godfather.com',
+      next: 'https://alert-incandescence.com',
+      previous: 'https://kaleidoscopic-omelet.info/',
+      self: 'https://sturdy-euphonium.biz/',
+      up: 'https://other-knight.org/'
+    }
+  }
+}
+8
+All ranks: [ '8', '6', '3' ]
