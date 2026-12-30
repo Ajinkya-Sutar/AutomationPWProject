@@ -285,18 +285,10 @@ jobs:
   #     - name: Deploy to STAGE
   #       run: echo "Deployed to STAGE ✅"
 
-  debug-stage:
-    name: Debug STAGE Condition
+  deploy-stage:
+    name: Deploy to STAGE
     needs: regression-qa
-    if: always()
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Check values
-        run: |
-          echo "Selected Environment: ${{ github.event.inputs.environment }}"
-          echo "QA Regression Result: ${{ needs.regression-qa.result }}"
-          echo "Stage Condition: ${{ contains(fromJSON('["stage","Prod"]'), github.event.inputs.environment) }}"      
+    if: ${{ !cancelled() && needs.regression-qa.result == 'success' && contains(fromJSON('["stage","Prod"]'), github.event.inputs.environment) }}   
 
   sanity-stage:
     name: STAGE - Sanity Tests
