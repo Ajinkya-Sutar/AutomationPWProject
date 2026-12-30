@@ -333,7 +333,7 @@ jobs:
           echo "========================================="
           echo "  Running SANITY @smoke on STAGE"
           echo "========================================="
-          npx playwright test --project=chromium --grep @smoke
+          npx playwright test --project=chromium
         env:
           ENV: stage
           BASE_URL: ${{ secrets.BASE_URL }}
@@ -438,7 +438,7 @@ jobs:
           echo "========================================="
           echo "  Running SMOKE @smoke on PROD"
           echo "========================================="
-          npx playwright test --project=chromium --grep @smoke
+          npx playwright test --project=chromium
         env:
           ENV: prod
           BASE_URL: ${{ secrets.BASE_URL }}
