@@ -294,9 +294,9 @@ jobs:
     steps:
       - name: Check values
         run: |
-        echo "Selected Environment: ${{ github.event.inputs.environment }}"
-        echo "QA Regression Result: ${{ needs.regression-qa.result }}"
-        echo "Stage Condition: ${{ contains(fromJSON('["stage","Prod"]'), github.event.inputs.environment) }}"      
+          echo "Selected Environment: ${{ github.event.inputs.environment }}"
+          echo "QA Regression Result: ${{ needs.regression-qa.result }}"
+          echo "Stage Condition: ${{ contains(fromJSON('["stage","Prod"]'), github.event.inputs.environment) }}"      
 
   sanity-stage:
     name: STAGE - Sanity Tests
