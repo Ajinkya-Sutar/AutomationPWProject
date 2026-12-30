@@ -1,0 +1,89 @@
+responseBody  {
+  data: [
+    {
+      category: 'SIGHTS',
+      relevance: 48.85,
+      name: 'New York JFK',
+      analytics: [Object],
+      geoCode: [Object],
+      distance: [Object],
+      address: [Object],
+      timeZoneOffset: '+01:00',
+      self: [Object],
+      rank: '5',
+      id: 'NRg5IQjq',
+      type: 'airport',
+      detailedName: 'Tokyo/JP: Narita',
+      tags: [Array],
+      subType: 'CITY',
+      iataCode: '[object Object]'
+    },
+    {
+      self: [Object],
+      address: [Object],
+      analytics: [Object],
+      subType: 'AIRPORT',
+      name: 'Dubai DXB',
+      distance: [Object],
+      rank: '10',
+      detailedName: 'London/GB: Heathrow',
+      timeZoneOffset: 'UTC',
+      relevance: 75.67,
+      iataCode: '[object Object]',
+      category: 'NIGHTLIFE',
+      type: 'city',
+      geoCode: [Object],
+      tags: [Array],
+      id: 'EzniEdYj'
+    },
+    {
+      id: 'EywU4BOK',
+      rank: '10',
+      analytics: [Object],
+      relevance: 13.42,
+      distance: [Object],
+      timeZoneOffset: '+01:00',
+      geoCode: [Object],
+      address: [Object],
+      type: 'airport',
+      name: 'Tokyo HND',
+      detailedName: 'Tokyo/JP: Narita',
+      tags: [Array],
+      subType: 'POINT_OF_INTEREST',
+      self: [Object],
+      iataCode: '[object Object]',
+      category: 'NIGHTLIFE'
+    },
+    {
+      analytics: [Object],
+      iataCode: '[object Object]',
+      detailedName: 'Paris/FR: Charles de Gaulle',
+      rank: '6',
+      category: 'SHOPPING',
+      id: 'fVN0TCmr',
+      timeZoneOffset: '+01:00',
+      name: 'Tokyo HND',
+      geoCode: [Object],
+      relevance: 78.95,
+      tags: [Array],
+      address: [Object],
+      subType: 'AIRPORT',
+      self: [Object],
+      distance: [Object],
+      type: 'location'
+    }
+  ],
+  meta: {
+    count: 499,
+    links: {
+      first: 'https://warmhearted-patroller.info',
+      last: 'https://acclaimed-validity.org',
+      next: 'https://altruistic-plugin.net',
+      previous: 'https://misguided-safe.biz/',
+      self: 'https://reckless-iridescence.name/',
+      up: 'https://sour-characterization.net/'
+    }
+  }
+}
+5
+All ranks: [ '5', '10', '10', '6' ]
