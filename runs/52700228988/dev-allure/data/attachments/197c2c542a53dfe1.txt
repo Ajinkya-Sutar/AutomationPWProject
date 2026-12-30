@@ -1,0 +1,71 @@
+responseBody  {
+  data: [
+    {
+      relevance: 0.81,
+      tags: [Array],
+      analytics: [Object],
+      type: 'city',
+      distance: [Object],
+      address: [Object],
+      self: [Object],
+      iataCode: '[object Object]',
+      id: 'wREr6g8z',
+      timeZoneOffset: 'UTC',
+      rank: '5',
+      geoCode: [Object],
+      detailedName: 'London/GB: Heathrow',
+      name: 'London LHR',
+      subType: 'AIRPORT',
+      category: 'RESTAURANT'
+    },
+    {
+      timeZoneOffset: '-05:00',
+      iataCode: '[object Object]',
+      type: 'location',
+      id: 'r90Z7lzg',
+      category: 'RESTAURANT',
+      geoCode: [Object],
+      self: [Object],
+      subType: 'DISTRICT',
+      distance: [Object],
+      analytics: [Object],
+      rank: '4',
+      tags: [Array],
+      address: [Object],
+      name: 'London LHR',
+      detailedName: 'New York/US: John F. Kennedy',
+      relevance: 11.64
+    },
+    {
+      timeZoneOffset: '+01:00',
+      subType: 'DISTRICT',
+      relevance: 98.78,
+      category: 'SIGHTS',
+      name: 'Tokyo HND',
+      distance: [Object],
+      tags: [Array],
+      geoCode: [Object],
+      self: [Object],
+      id: 'GKDYvK4q',
+      detailedName: 'London/GB: Heathrow',
+      rank: '8',
+      address: [Object],
+      iataCode: '[object Object]',
+      analytics: [Object],
+      type: 'airport'
+    }
+  ],
+  meta: {
+    count: 242,
+    links: {
+      first: 'https://better-lender.com/',
+      last: 'https://knowledgeable-thunderbolt.com/',
+      next: 'https://expert-fellow.name/',
+      previous: 'https://entire-interior.info',
+      self: 'https://flawless-seagull.name/',
+      up: 'https://silky-case.info/'
+    }
+  }
+}
+5
+All ranks: [ '5', '4', '8' ]
