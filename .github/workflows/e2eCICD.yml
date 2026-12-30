@@ -286,14 +286,14 @@ jobs:
   #       run: echo "Deployed to STAGE ✅"
 
   debug-stage:
-  name: Debug STAGE Condition
-  needs: regression-qa
-  if: always()
-  runs-on: ubuntu-latest
+    name: Debug STAGE Condition
+    needs: regression-qa
+    if: always()
+    runs-on: ubuntu-latest
 
-  steps:
-    - name: Check values
-      run: |
+    steps:
+      - name: Check values
+        run: |
         echo "Selected Environment: ${{ github.event.inputs.environment }}"
         echo "QA Regression Result: ${{ needs.regression-qa.result }}"
         echo "Stage Condition: ${{ contains(fromJSON('["stage","Prod"]'), github.event.inputs.environment) }}"      
